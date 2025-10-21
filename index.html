@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ami Arfi | Portfolio</title>
+
+  <!-- ====== BASIC STYLING ====== -->
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background-color: #0d1117;
+      color: #c9d1d9;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #161b22;
+      color: #58a6ff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #8b949e;
+    }
+
+    section {
+      padding: 2rem 15%;
+    }
+
+    h2 {
+      color: #58a6ff;
+      border-bottom: 2px solid #30363d;
+      padding-bottom: 0.5rem;
+    }
+
+    ul {
+      list-style: square;
+      padding-left: 1.5rem;
+    }
+
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      background: #161b22;
+      padding: 1rem;
+      color: #8b949e;
+      margin-top: 2rem;
+    }
+
+    .project {
+      background: #161b22;
+      padding: 1rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      box-shadow: 0 0 5px #30363d;
+    }
+
+    .project h3 {
+      margin: 0;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.5rem;
+    }
+
+    .skill-box {
+      background: #161b22;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-align: center;
+      box-shadow: 0 0 5px #30363d;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER SECTION ===== -->
+  <header>
+    <h1>👋 Hi, I'm Ami Arfi</h1>
+    <p>CSE Undergraduate at RUET | Trainer at RAPL | Competitive Programmer</p>
+  </header>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a Computer Science and Engineering student at RUET who loves solving problems 
+      through code. As a trainer at RAPL, I help others improve their programming and DSA skills. 
+      My interests include algorithms, competitive programming, and building useful applications.
+    </p>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box">C</div>
+      <div class="skill-box">C++</div>
+      <div class="skill-box">Python</div>
+      <div class="skill-box">Data Structures & Algorithms</div>
+      <div class="skill-box">Django</div>
+      <div class="skill-box">HTML, CSS, JavaScript</div>
+      <div class="skill-box">Object-Oriented Programming</div>
+      <div class="skill-box">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3><a href="https://github.com/amiarfi/smart-scheduler" target="_blank">Smart Scheduler</a></h3>
+      <p>A Django web app for RUET Medical Center that helps manage doctors, appointments, and patient information.</p>
+    </div>
+
+    <div class="project">
+      <h3><a href="https://github.com/amiarfi/stock-backtester" target="_blank">Stock Market Strategy Backtester</a></h3>
+      <p>A Python project that backtests trading strategies using 10 years of stock market data stored in a local database.</p>
+    </div>
+
+    <div class="project">
+      <h3><a href="https://github.com/amiarfi/graph-pathfinder" target="_blank">Graph Path Finder</a></h3>
+      <p>Python tool to find paths and costs in weighted directed graphs using BFS and DFS.</p>
+    </div>
+  </section>
+
+  <!-- ===== ACHIEVEMENTS SECTION ===== -->
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Trainer at RUET Programming Lab (RAPL)</li>
+      <li>Top 10 in RUET Intra University Programming Contest</li>
+      <li>5⭐ C++ coder on HackerRank</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📧 <strong>Email:</strong> your-email@example.com</p>
+    <p>🔗 <a href="https://linkedin.com/in/your-profile" target="_blank">LinkedIn</a></p>
+    <p>💻 <a href="https://github.com/amiarfi" target="_blank">GitHub</a></p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Ami Arfi | Built with 💙 using HTML & CSS | Hosted on GitHub Pages</p>
+  </footer>
+
+</body>
+</html>
